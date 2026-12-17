@@ -119,3 +119,45 @@ BCA Honours | Brainware University
 
 Academic Research Project – Image Processing and Machine Learning
 
+## Project Visualizations
+
+### Sample Tomato Leaf Images
+
+![Sample Leaf Images](images/sample_leaf_images.png)
+
+### Dataset Distribution
+
+![Dataset Distribution](images/dataset_distribution.png)
+
+### Image Preprocessing
+
+![Image Preprocessing](images/image_preprocessing.png)
+
+### Image Segmentation
+
+![Image Segmentation](images/image_segmentation.png)
+
+### Segmentation Accuracy Comparison
+
+![Segmentation Accuracy](images/segmentation_accuracy_comparison.png)
+
+### Colour and Texture Feature Comparison
+
+![Feature Comparison](images/feature_accuracy_comparison.png)
+
+### Machine Learning Model Performance
+
+![Model Performance](images/model_performance_comparison.png)
+
+### Confusion Matrix Comparison
+
+![Confusion Matrix](images/confusion_matrix_comparison.png)
+
+## Experimental Result Files
+
+- [Segmentation and Model Comparison](results/segmentation_model_comparison.csv)
+- [Complete Experimental Results](results/complete_experimental_results.csv)
+- [Random Forest Classification Report](results/random_forest_classification_report.csv)
+
+
+
